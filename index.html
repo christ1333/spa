@@ -89,6 +89,7 @@
                 <nav>
                     <a href="#home" class="active">Home</a>
                     <a href="#about">About</a>
+                    <a href="#network">Our Network</a>
                     <a href="#services">Massage</a>
                     <a href="#services">Skin Care</a>
                     <a href="#packages">Packages</a>
@@ -180,6 +181,36 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="network-section" id="network">
+        <div class="container">
+            <div class="network-heading">
+                <span class="eyebrow">Care across borders</span>
+                <h2>Wellness professionals, wherever you are.</h2>
+                <p>Haven connects you with independent massage therapists, beauty artists, fitness coaches, and personal trainers across the Americas, Europe—including Spain—and Asia.</p>
+            </div>
+            <div class="network-grid">
+                <article class="network-card">
+                    <i class="fas fa-location-dot" aria-hidden="true"></i>
+                    <h3>Matched near you</h3>
+                    <p>Tell us your location and the service you need. We’ll connect you with a nearby available professional in our network.</p>
+                </article>
+                <article class="network-card">
+                    <i class="fas fa-spa" aria-hidden="true"></i>
+                    <h3>Local studios &amp; spas</h3>
+                    <p>Our partnerships with massage studios, spas, and wellness businesses help us coordinate appointments close to home.</p>
+                </article>
+                <article class="network-card">
+                    <i class="fas fa-calendar-check" aria-hidden="true"></i>
+                    <h3>Booking handled by Haven</h3>
+                    <p>No need to negotiate directly with a provider. We coordinate your request and confirm availability, service details, and pricing with you.</p>
+                </article>
+            </div>
+            <div class="network-action">
+                <a href="#contact" class="btn book-btn">Find a nearby professional</a>
             </div>
         </div>
     </section>
@@ -524,7 +555,7 @@
 
             function updateBookingMessage(serviceName) {
                 var bookingRequest = serviceName ? 'a session for ' + serviceName : 'a session';
-                var message = "Hi Haven Massage Studio, I'd like to book " + bookingRequest + ". Please let me know your availability.";
+                var message = "Hi Haven Massage Studio, I'd like to book " + bookingRequest + ". I'm located in [city/country]. Please match me with a nearby available professional and confirm availability and pricing.";
                 var encodedMessage = encodeURIComponent(message);
                 var emailSubject = encodeURIComponent('Booking request: ' + (serviceName || 'Massage session'));
 
