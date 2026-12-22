@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lisa Spa | Full Body Massage & Skin Care</title>
-    <meta name="description" content="Lisa Spa offers luxurious full body massage, skin care, and facials services in-store and at home for total relaxation and glow." />
+    <title>Haven Massage Studio | Massage &amp; Skin Care</title>
+    <meta name="description" content="Haven Massage Studio offers relaxing massage, skin care, and facial treatments in-studio and at home." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -15,23 +15,48 @@
 </head>
 
 <body>
+    <div class="christmas-announcement">
+        <span class="announcement-countdown" id="christmas-countdown">00d 00h 00m 00s</span>
+        <span class="announcement-divider" aria-hidden="true"></span>
+        <i class="fas fa-gift" aria-hidden="true"></i>
+        <span>Christmas Spa Specials</span>
+        <span class="christmas-tree" aria-hidden="true">
+            <span class="tree-star"></span>
+            <span class="tree-tier tree-tier-top"></span>
+            <span class="tree-tier tree-tier-middle"></span>
+            <span class="tree-tier tree-tier-bottom"></span>
+            <span class="tree-trunk"></span>
+            <span class="tree-light tree-light-one"></span>
+            <span class="tree-light tree-light-two"></span>
+            <span class="tree-light tree-light-three"></span>
+            <span class="tree-light tree-light-four"></span>
+        </span>
+        <span class="announcement-divider" aria-hidden="true"></span>
+        <a href="#packages">Unwrap the festive offers</a>
+    </div>
+    <canvas id="snowfall" aria-hidden="true"></canvas>
+
     <header class="main-header">
         <div class="main-info">
             <div class="container">
                 <div class="row header-row">
                     <div class="brand-block">
-                        <img class="brand-logo" src="images/logo.jpg" alt="Lisa Spa logo" />
-                        <div class="brand-copy">
-                            <span class="brand-name">LISA SPA</span>
-                            <small>Beauty & Wellness</small>
+                        <div class="brand-identity">
+                            <img class="brand-logo" src="images/haven-massage-studio-logo.svg" alt="Haven Massage Studio logo" />
+                            <div class="brand-copy">
+                                <span class="brand-name">HAVEN</span>
+                                <small>Massage Studio</small>
+                            </div>
                         </div>
                     </div>
 
-                    <button class="nav-toggle mobile-toggle " aria-label="Toggle navigation " aria-expanded="false ">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
+                    <div class="mobile-menu-cluster">
+                        <button class="nav-toggle mobile-toggle " aria-label="Toggle navigation " aria-expanded="false ">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
 
                     <div class="header-contact-group ">
                         <div class="contact ">
@@ -41,7 +66,7 @@
                             <div class="contact-main ">
                                 <a href="https://wa.me/message/FJPXHMPRDWSFP1" target="_blank" rel="noopener noreferrer">WhatsApp</a>
                                 <br />
-                                <a href="https://t.me/12514200989" target="_blank" rel="noopener noreferrer">Telegram</a>
+                                <a href="https://t.me/Havenmassagestudio" target="_blank" rel="noopener noreferrer">Telegram</a>
                             </div>
                         </div>
 
@@ -112,10 +137,10 @@
         <div class="container ">
             <div class="row intro-row ">
                 <div class="col-12 col-md-6 ">
-                    <span class="eyebrow text-left ">Why Lisa Spa</span>
+                    <span class="eyebrow text-left ">Why Haven Massage Studio</span>
                     <h2>Luxury full body massage and skin care, designed for your glow.</h2>
                     <p>
-                        Lisa Spa specializes in high-quality full body massage treatments, skin care, and facials. Enjoy a relaxing experience in-store or book a home service for comfort, convenience, and total rest.
+                        Haven Massage Studio specializes in high-quality full body massage treatments, skin care, and facials. Enjoy a relaxing experience in-studio or book a home service for comfort, convenience, and total rest.
                     </p>
                     <div class="feature-grid ">
                         <div class="feature-item ">
@@ -182,8 +207,9 @@
                     <div class="service-title "><b>Full body massage</b></div>
                     <div class="description ">Deep relaxation and tension release with a soothing massage tailored to your body and comfort.</div>
                     <div class="service-details ">
-                        <span>From $300</span>
+                        <div class="service-price"><del>Was $300</del><span>Christmas special: $100</span></div>
                         <p>available in-store and as a home service.</p>
+                        <a href="#contact" class="btn book-btn service-book-btn">Book a session</a>
                     </div>
                 </div>
 
@@ -194,8 +220,9 @@
                     <div class="service-title "><b>Home service</b></div>
                     <div class="description ">Enjoy a calming massage in the comfort of your home, with a professional and relaxing experience.</div>
                     <div class="service-details ">
-                        <span>From $300</span>
+                        <div class="service-price"><del>Was $300</del><span>Christmas special: $100</span></div>
                         <p>ideal for rest, recovery, and convenience.</p>
+                        <a href="#contact" class="btn book-btn service-book-btn">Book a session</a>
                     </div>
                 </div>
 
@@ -206,8 +233,9 @@
                     <div class="service-title "><b>Massage therapy</b></div>
                     <div class="description ">Targeted massage care that helps reduce stress, improve circulation, and restore your energy.</div>
                     <div class="service-details ">
-                        <span>From $300</span>
+                        <div class="service-price"><del>Was $300</del><span>Christmas special: $100</span></div>
                         <p>customized to your needs and pressure preference.</p>
+                        <a href="#contact" class="btn book-btn service-book-btn">Book a session</a>
                     </div>
                 </div>
 
@@ -218,8 +246,9 @@
                     <div class="service-title "><b>Skin care</b></div>
                     <div class="description ">Glowing facial and skin treatments designed to hydrate, smooth, and refresh your complexion.</div>
                     <div class="service-details ">
-                        <span>From $200</span>
+                        <div class="service-price"><del>Was $200</del><span>Christmas special: $100</span></div>
                         <p>tailored to restore your natural glow.</p>
+                        <a href="#contact" class="btn book-btn service-book-btn">Book a session</a>
                     </div>
                 </div>
 
@@ -230,8 +259,9 @@
                     <div class="service-title "><b>Body polish</b></div>
                     <div class="description ">Gentle exfoliation and soothing body care that leaves your skin soft, smooth, and refreshed.</div>
                     <div class="service-details ">
-                        <span>From $200</span>
+                        <div class="service-price"><del>Was $200</del><span>Christmas special: $100</span></div>
                         <p>perfect before special events or self-care days.</p>
+                        <a href="#contact" class="btn book-btn service-book-btn">Book a session</a>
                     </div>
                 </div>
 
@@ -242,8 +272,9 @@
                     <div class="service-title "><b>Spa treatment</b></div>
                     <div class="description ">A calming full-body treatment focused on relaxation, wellness, and a renewed sense of balance.</div>
                     <div class="service-details ">
-                        <span>From $200</span>
+                        <div class="service-price"><del>Was $200</del><span>Christmas special: $100</span></div>
                         <p>for a more indulgent reset and glow-up.</p>
+                        <a href="#contact" class="btn book-btn service-book-btn">Book a session</a>
                     </div>
                 </div>
             </div>
@@ -265,7 +296,7 @@
                         <h3>Lisa Hudson</h3>
                         <p>Massage therapist</p>
                         <div class="social-link ">
-                            <a href="https://www.facebook.com/share/1FRYVE7rQN/?mibextid=wwXIfr " target="_blank " rel="noopener noreferrer " aria-label="Facebook "><i class="fab fa-facebook-f "></i></a>
+                            <a href="https://www.facebook.com/share/1MwxkGSZnk/?mibextid=wwXIfr " target="_blank " rel="noopener noreferrer " aria-label="Facebook "><i class="fab fa-facebook-f "></i></a>
                             <a href="https://www.instagram.com/lisa_hudson133?stkn=MTI5YnpxdXRqa3Q0eQ%3D%3D&utm_source=qr " target="_blank " rel="noopener noreferrer " aria-label="Instagram "><i class="fab fa-instagram "></i></a>
                             <a href="https://wa.me/message/FJPXHMPRDWSFP1 " target="_blank " rel="noopener noreferrer " aria-label="WhatsApp "><i class="fab fa-whatsapp "></i></a>
                         </div>
@@ -279,7 +310,7 @@
                         <h3>Lucas Jenny</h3>
                         <p>Makeup artist</p>
                         <div class="social-link ">
-                            <a href="https://www.facebook.com/share/1FRYVE7rQN/?mibextid=wwXIfr " target="_blank " rel="noopener noreferrer " aria-label="Facebook "><i class="fab fa-facebook-f "></i></a>
+                            <a href="https://www.facebook.com/share/1MwxkGSZnk/?mibextid=wwXIfr " target="_blank " rel="noopener noreferrer " aria-label="Facebook "><i class="fab fa-facebook-f "></i></a>
                             <a href="https://www.instagram.com/lisa_hudson133?stkn=MTI5YnpxdXRqa3Q0eQ%3D%3D&utm_source=qr " target="_blank " rel="noopener noreferrer " aria-label="Instagram "><i class="fab fa-instagram "></i></a>
                             <a href="https://wa.me/message/FJPXHMPRDWSFP1 " target="_blank " rel="noopener noreferrer " aria-label="WhatsApp "><i class="fab fa-whatsapp "></i></a>
                         </div>
@@ -293,7 +324,7 @@
                         <h3>Amy Hantigont</h3>
                         <p>Cosmetic surgeon</p>
                         <div class="social-link ">
-                            <a href="https://www.facebook.com/share/1FRYVE7rQN/?mibextid=wwXIfr " target="_blank " rel="noopener noreferrer " aria-label="Facebook "><i class="fab fa-facebook-f "></i></a>
+                            <a href="https://www.facebook.com/share/1MwxkGSZnk/?mibextid=wwXIfr " target="_blank " rel="noopener noreferrer " aria-label="Facebook "><i class="fab fa-facebook-f "></i></a>
                             <a href="https://www.instagram.com/lisa_hudson133?stkn=MTI5YnpxdXRqa3Q0eQ%3D%3D&utm_source=qr " target="_blank " rel="noopener noreferrer " aria-label="Instagram "><i class="fab fa-instagram "></i></a>
                             <a href="https://wa.me/message/FJPXHMPRDWSFP1 " target="_blank " rel="noopener noreferrer " aria-label="WhatsApp "><i class="fab fa-whatsapp "></i></a>
                         </div>
@@ -307,7 +338,7 @@
                         <h3>Jeniffer Henry</h3>
                         <p>Nail artist</p>
                         <div class="social-link ">
-                            <a href="https://www.facebook.com/share/1FRYVE7rQN/?mibextid=wwXIfr " target="_blank " rel="noopener noreferrer " aria-label="Facebook "><i class="fab fa-facebook-f "></i></a>
+                            <a href="https://www.facebook.com/share/1MwxkGSZnk/?mibextid=wwXIfr " target="_blank " rel="noopener noreferrer " aria-label="Facebook "><i class="fab fa-facebook-f "></i></a>
                             <a href="https://www.instagram.com/lisa_hudson133?stkn=MTI5YnpxdXRqa3Q0eQ%3D%3D&utm_source=qr " target="_blank " rel="noopener noreferrer " aria-label="Instagram "><i class="fab fa-instagram "></i></a>
                             <a href="https://wa.me/message/FJPXHMPRDWSFP1 " target="_blank " rel="noopener noreferrer " aria-label="WhatsApp "><i class="fab fa-whatsapp "></i></a>
                         </div>
@@ -334,16 +365,16 @@
             <div class="row footer-row ">
                 <div class="col-4">
                     <div class="footer-logo">
-                        <a href="#home" aria-label="Lisa Spa home" class="footer-brand-link">
-                            <img class="brand-logo brand-logo-footer" src="images/logo.jpg" alt="Lisa Spa logo" />
+                        <a href="#home" aria-label="Haven Massage Studio home" class="footer-brand-link">
+                            <img class="brand-logo brand-logo-footer" src="images/haven-massage-studio-logo.svg" alt="Haven Massage Studio logo" />
                             <div class="footer-brand-copy">
-                                <span class="footer-brand-name">LISA SPA</span>
-                                <small>Beauty &amp; Wellness</small>
+                                <span class="footer-brand-name">HAVEN</span>
+                                <small>Massage Studio</small>
                             </div>
                         </a>
                     </div>
                     <ul class="sns ">
-                        <li class="icon-fb "><a href="https://www.facebook.com/share/1FRYVE7rQN/?mibextid=wwXIfr " target="_blank " rel="noopener noreferrer "><i class="fab fa-facebook-f "></i></a></li>
+                        <li class="icon-fb "><a href="https://www.facebook.com/share/1MwxkGSZnk/?mibextid=wwXIfr " target="_blank " rel="noopener noreferrer "><i class="fab fa-facebook-f "></i></a></li>
                         <li class="icon-twitter "><a href="https://wa.me/message/FJPXHMPRDWSFP1 " target="_blank " rel="noopener noreferrer "><i class="fab fa-whatsapp "></i></a></li>
                         <li class="icon-instagram "><a href="https://www.instagram.com/lisa_hudson133?stkn=MTI5YnpxdXRqa3Q0eQ%3D%3D&utm_source=qr " target="_blank " rel="noopener noreferrer "><i class="fab fa-instagram "></i></a></li>
                     </ul>
@@ -364,7 +395,7 @@
                             <i class="fab fa-telegram-plane "></i>
                         </div>
                         <div class="contact-main ">
-                            <a href="https://t.me/12514200989 ">Telegram: 12514200989</a>
+                            <a href="https://t.me/Havenmassagestudio">Telegram: @Havenmassagestudio</a>
                         </div>
                     </div>
                     <div class="contact ">
@@ -388,7 +419,7 @@
             </div>
 
             <div class="row ">
-                <div class="copyright ">© 2026 Lisa Spa • Crafted for beauty and balance.</div>
+                <div class="copyright ">© 2026 Haven Massage Studio • Crafted for beauty and balance.</div>
             </div>
         </div>
     </footer>
@@ -401,25 +432,22 @@
         <div class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
             <button class="booking-close" id="bookingClose" aria-label="Close">&times;</button>
             <h3 id="bookingTitle">Book via</h3>
-            <p>Choose how you'd like to contact us:</p>
+            <p>Choose how you'd like to contact us. Your booking message is ready:</p>
+            <p class="booking-message" id="bookingMessage" aria-live="polite"></p>
             <div class="booking-options">
-                <a class="booking-option" href="https://wa.me/13204191252" target="_blank" rel="noopener noreferrer">
+                <a class="booking-option" id="bookingWhatsApp" href="https://wa.me/13204191252" target="_blank" rel="noopener noreferrer">
                     <i class="fab fa-whatsapp"></i>
                     <span>WhatsApp</span>
                 </a>
-                <a class="booking-option" href="https://t.me/12514200989" target="_blank" rel="noopener noreferrer">
+                <a class="booking-option" id="bookingTelegram" href="https://t.me/Havenmassagestudio" target="_blank" rel="noopener noreferrer">
                     <i class="fab fa-telegram-plane"></i>
                     <span>Telegram</span>
                 </a>
-                <a class="booking-option" href="tel:+13204191252">
-                    <i class="fas fa-phone"></i>
-                    <span>Local call</span>
-                </a>
-                <a class="booking-option" href="mailto:lisaspa@gmail10p.com">
+                <a class="booking-option" id="bookingEmail" href="mailto:lisaspa@gmail10p.com">
                     <i class="fas fa-envelope"></i>
                     <span>Email</span>
                 </a>
-                <a class="booking-option" href="https://www.facebook.com/share/1FRYVE7rQN/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+                <a class="booking-option" href="https://www.facebook.com/share/1MwxkGSZnk/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
                     <i class="fab fa-facebook-f"></i>
                     <span>Facebook</span>
                 </a>
@@ -493,8 +521,23 @@
                 $bookingModal.removeClass('active').attr('aria-hidden', 'true');
             }
 
+            function updateBookingMessage(serviceName) {
+                var bookingRequest = serviceName ? 'a session for ' + serviceName : 'a session';
+                var message = "Hi Haven Massage Studio, I'd like to book " + bookingRequest + ". Please let me know your availability.";
+                var encodedMessage = encodeURIComponent(message);
+                var emailSubject = encodeURIComponent('Booking request: ' + (serviceName || 'Massage session'));
+
+                $('#bookingMessage').text(message);
+                $('#bookingWhatsApp').attr('href', 'https://wa.me/13204191252?text=' + encodedMessage);
+                $('#bookingTelegram').attr('href', 'https://t.me/Havenmassagestudio?text=' + encodedMessage);
+                $('#bookingEmail').attr('href', 'mailto:lisaspa@gmail10p.com?subject=' + emailSubject + '&body=' + encodedMessage);
+            }
+
             $('.book-btn').on('click', function(e) {
                 e.preventDefault();
+                e.stopPropagation();
+                var serviceName = $.trim($(this).closest('.service-box').find('.service-title').text());
+                updateBookingMessage(serviceName);
                 openBooking();
             });
 
@@ -522,6 +565,92 @@
                 }, 'slow');
             });
         });
+
+        (function() {
+            function getNextChristmas() {
+                var now = new Date();
+                var year = now.getFullYear();
+                var christmas = new Date(year, 11, 25, 0, 0, 0);
+                if (now >= christmas) {
+                    christmas = new Date(year + 1, 11, 25, 0, 0, 0);
+                }
+                return christmas;
+            }
+
+            var target = getNextChristmas();
+
+            function updateCountdown() {
+                var remaining = Math.max(0, target.getTime() - Date.now());
+                var days = Math.floor(remaining / 86400000);
+                var hours = Math.floor((remaining % 86400000) / 3600000);
+                var minutes = Math.floor((remaining % 3600000) / 60000);
+                var seconds = Math.floor((remaining % 60000) / 1000);
+
+                document.getElementById('christmas-countdown').textContent =
+                    String(days).padStart(2, '0') + 'd ' +
+                    String(hours).padStart(2, '0') + 'h ' +
+                    String(minutes).padStart(2, '0') + 'm ' +
+                    String(seconds).padStart(2, '0') + 's';
+            }
+
+            updateCountdown();
+            window.setInterval(updateCountdown, 1000);
+
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                var canvas = document.getElementById('snowfall');
+                var context = canvas.getContext('2d');
+                var flakes = [];
+
+                function resizeSnow() {
+                    canvas.width = window.innerWidth;
+                    canvas.height = window.innerHeight;
+                }
+
+                function createFlakes() {
+                    var count = Math.min(70, Math.max(35, Math.floor(window.innerWidth / 18)));
+                    flakes = [];
+                    for (var i = 0; i < count; i++) {
+                        flakes.push({
+                            x: Math.random() * canvas.width,
+                            y: Math.random() * canvas.height,
+                            radius: Math.random() * 2.8 + 1,
+                            speed: Math.random() * 1.2 + 0.35,
+                            drift: Math.random() * 0.8 - 0.4,
+                            opacity: Math.random() * 0.55 + 0.35
+                        });
+                    }
+                }
+
+                function drawSnow() {
+                    context.clearRect(0, 0, canvas.width, canvas.height);
+                    for (var i = 0; i < flakes.length; i++) {
+                        var flake = flakes[i];
+                        context.beginPath();
+                        context.arc(flake.x, flake.y, flake.radius, 0, Math.PI * 2);
+                        context.fillStyle = 'rgba(255, 255, 255, ' + flake.opacity + ')';
+                        context.fill();
+
+                        flake.y += flake.speed;
+                        flake.x += flake.drift;
+                        if (flake.y > canvas.height + 5) {
+                            flake.y = -5;
+                            flake.x = Math.random() * canvas.width;
+                        }
+                        if (flake.x > canvas.width + 5) flake.x = -5;
+                        if (flake.x < -5) flake.x = canvas.width + 5;
+                    }
+                    window.requestAnimationFrame(drawSnow);
+                }
+
+                resizeSnow();
+                createFlakes();
+                drawSnow();
+                window.addEventListener('resize', function() {
+                    resizeSnow();
+                    createFlakes();
+                });
+            }
+        })();
     </script>
 </body>
 
